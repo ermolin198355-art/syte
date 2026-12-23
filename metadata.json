@@ -1,0 +1,6 @@
+{
+  "name": "Кредитный юрист",
+  "description": "Бесплатная консультация кредитного юриста: разбор долгов, защита от коллекторов (230-ФЗ), работа с ФССП и судебными приказами. Оценка рисков и план действий.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
